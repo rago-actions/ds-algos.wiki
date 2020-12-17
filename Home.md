@@ -1,1 +1,2 @@
-Welcome to the ds-algos wiki!
+[Welcome to the ds-algos wiki!](README.MD)
+
